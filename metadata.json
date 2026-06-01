@@ -1,0 +1,6 @@
+{
+  "name": "Be My Aurora",
+  "description": "A futuristic bilingual AI assistant representing Aurore Dang Vu's professional profile, featuring an interactive holographic voice visualizer.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
